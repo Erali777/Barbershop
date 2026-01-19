@@ -1,0 +1,7 @@
+{
+  "name": "Iron & Ember Barbershop",
+  "description": "A premier modern barbershop located in Calgary, AB, featuring AI-powered style consultations and a seamless booking experience.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
